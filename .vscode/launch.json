@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Run Project (run.bat)",
+            "type": "pwa-node",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "runtimeExecutable": "cmd.exe",
+            "runtimeArgs": ["/C", "start", "\\\"\\\"", "${workspaceFolder}\\run.bat"],
+            "console": "externalTerminal",
+            "env": {}
+        }
+    ]
+}
